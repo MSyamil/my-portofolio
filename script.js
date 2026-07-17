@@ -8,8 +8,8 @@ const projectsData = [
     title: "Cinematch",
     category: "Web Application",
     status: "Active Deployment",
-    client: "Personal Project",
-    duration: "3 Months",
+    client: "College Project",
+    duration: "1 Month",
     image: "assets/projek1.png",
     tags: ["Laravel", "Tailwind", "MySQL", "AHP", "SAW", "TMDB API", "Biometric Login"],
     description: `
@@ -29,8 +29,8 @@ const projectsData = [
     title: "SITAROP",
     category: "Web Application",
     status: "Active Deployment",
-    client: "Academic Project",
-    duration: "4 Months",
+    client: "College Project",
+    duration: "1 Month",
     image: "assets/projek2.png",
     tags: ["Laravel", "Tailwind", "MySQL", "Canvas API", "Handwriting Validation", "Audio Feedback"],
     description: `
@@ -50,8 +50,8 @@ const projectsData = [
     title: "Generative AI Black Box Testing",
     category: "Web Application",
     status: "Active Deployment",
-    client: "Research Project",
-    duration: "2 Months",
+    client: "College Project",
+    duration: "1 Week",
     image: "assets/projek3.png",
     tags: ["Streamlit", "Python", "Playwright", "Gemini API", "GPT API", "Vision LLM", "QA Automation"],
     description: `
@@ -484,6 +484,13 @@ document.addEventListener('DOMContentLoaded', () => {
 
       // Show mock transmission console overlays
       consoleOverlay.classList.remove('hidden');
+
+      // Start the Web3Forms submission in parallel
+      const formData = new FormData(contactForm);
+      const submitPromise = fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
       
       // Telemetry sequence timing
       setTimeout(() => {
@@ -495,8 +502,22 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 2000);
 
       setTimeout(() => {
-        step4.classList.remove('hidden');
-        consoleResetBtn.classList.remove('hidden');
+        submitPromise
+          .then(res => res.json())
+          .then(data => {
+            if (data.success) {
+              step4.innerHTML = `<span class="text-green">200 SUCCESS</span>: Message transmitted successfully!`;
+            } else {
+              step4.innerHTML = `<span class="text-danger">500 ERROR</span>: Submission failed: ${data.message}`;
+            }
+          })
+          .catch(err => {
+            step4.innerHTML = `<span class="text-danger">ERROR</span>: Network communication failure.`;
+          })
+          .finally(() => {
+            step4.classList.remove('hidden');
+            consoleResetBtn.classList.remove('hidden');
+          });
       }, 3000);
     });
   }

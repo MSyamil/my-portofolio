@@ -91,7 +91,7 @@
             </div>
             <div class="avatar-info">
               <h3>Muhammad Syamil</h3>
-              <p>Front-End & Full Stack Developer</p>
+              <p>Front-End | Full Stack Developer</p>
               <div class="tech-tags-mini">
                 <span>Laravel</span>
                 <span>Tailwind</span>
@@ -136,7 +136,7 @@
             </div>
             <div class="terminal-input-line">
               <span class="terminal-prompt">visitor@msyamil.dev:~$</span>
-              <input type="text" id="terminal-input" class="terminal-input" autofocus autocomplete="off" spellcheck="false" placeholder="type 'help'...">
+              <input type="text" id="terminal-input" class="terminal-input" autocomplete="off" spellcheck="false" placeholder="type 'help'...">
             </div>
           </div>
         </div>
@@ -435,14 +435,18 @@
             </p>
             <div class="contact-methods">
               <div class="contact-method">
-                <i data-lucide="mail" class="text-cyan"></i>
+                <i class="text-cyan">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+                </i>
                 <div>
                   <h4>Email</h4>
                   <p><a href="mailto:Muhammadsyamil2306@gmail.com">Muhammadsyamil2306@gmail.com</a></p>
                 </div>
               </div>
               <div class="contact-method">
-                <i data-lucide="map-pin" class="text-purple"></i>
+                <i class="text-purple">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </i>
                 <div>
                   <h4>Location</h4>
                   <p>Bogor, Jawa Barat</p>
@@ -483,23 +487,24 @@
             </div>
 
             <form id="contact-form" class="contact-form">
+              <input type="hidden" name="access_key" value="7fb2ae93-e8fb-4e56-a5de-7f61a851c626">
               <div class="form-group">
-                <input type="text" id="form-name" class="form-input" required placeholder=" ">
+                <input type="text" id="form-name" name="name" class="form-input" required placeholder=" ">
                 <label for="form-name" class="form-label">Name</label>
                 <div class="form-bar"></div>
               </div>
               <div class="form-group">
-                <input type="email" id="form-email" class="form-input" required placeholder=" ">
+                <input type="email" id="form-email" name="email" class="form-input" required placeholder=" ">
                 <label for="form-email" class="form-label">Email Address</label>
                 <div class="form-bar"></div>
               </div>
               <div class="form-group">
-                <input type="text" id="form-subject" class="form-input" required placeholder=" ">
+                <input type="text" id="form-subject" name="subject" class="form-input" required placeholder=" ">
                 <label for="form-subject" class="form-label">Subject</label>
                 <div class="form-bar"></div>
               </div>
               <div class="form-group">
-                <textarea id="form-message" class="form-input" required rows="5" placeholder=" "></textarea>
+                <textarea id="form-message" name="message" class="form-input" required rows="5" placeholder=" "></textarea>
                 <label for="form-message" class="form-label">Message Payload</label>
                 <div class="form-bar"></div>
               </div>

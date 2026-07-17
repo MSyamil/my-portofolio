@@ -15,8 +15,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   if (!terminalInput) return;
 
-  // Initial terminal focus
-  terminalInput.focus();
   // Refocus input if click inside terminal body
   terminalBody.addEventListener('click', (e) => {
     if (e.target !== terminalClearBtn && !terminalClearBtn.contains(e.target)) {
