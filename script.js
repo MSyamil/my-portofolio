@@ -14,13 +14,13 @@ const projectsData = [
     tags: ["Laravel", "Tailwind", "MySQL", "AHP", "SAW", "TMDB API", "Biometric Login"],
     description: `
       <h4>System Architecture & Overview</h4>
-      <p>Aplikasi rekomendasi film interaktif yang membantu pengguna menemukan film terbaik sesuai dengan suasana hati mereka secara real-time. Dengan mengintegrasikan API TMDB, aplikasi ini menggunakan algoritma AHP (Analytical Hierarchy Process) dan SAW (Simple Additive Weighting) untuk menghitung skor kecocokan film berdasarkan keseimbangan antara penilaian kritikus (Critics Rating) dan popularitas global (Global Hype). Aplikasi ini juga sudah mendukung biometric login (face id & fingerprint).</p>
+      <p>An interactive movie recommendation web application that helps users find the best movies matching their mood in real-time. Integrating the TMDB API, this app utilizes AHP (Analytical Hierarchy Process) and SAW (Simple Additive Weighting) algorithms to calculate film compatibility scores based on critics' ratings and global popularity. The system also supports biometric authentication (face ID & fingerprint).</p>
       
       <h4>The Challenge</h4>
-      <p>Pengguna sering kesulitan menemukan saran film yang baru (belum pengguna tonton).</p>
+      <p>Users often struggle to discover new film recommendations that they haven't watched yet.</p>
       
       <h4>The Solution</h4>
-      <p>Mengintegrasikan API TMDB dengan algoritma AHP-SAW untuk menghitung skor kecocokan film berdasarkan keseimbangan antara penilaian kritikus dan popularitas global untuk mempermudah menemukan saran film, serta menambahkan biometric login (face ID & fingerprint) untuk personalisasi yang lebih aman dan cepat.</p>
+      <p>Integrating the TMDB API with AHP-SAW algorithms to compute movie match scores based on a balance of critics' ratings and global hype, while implementing biometric login for a highly secure and customized user experience.</p>
     `,
     github: "https://github.com/MSyamil",
     live: "https://cinematch.free.nf/"
@@ -35,13 +35,13 @@ const projectsData = [
     tags: ["Laravel", "Tailwind", "MySQL", "Canvas API", "Handwriting Validation", "Audio Feedback"],
     description: `
       <h4>System Architecture & Overview</h4>
-      <p>Aplikasi pembelajaran interaktif berbasis web yang dirancang khusus untuk anak-anak usia dini (PAUD/TK) agar dapat belajar menulis (huruf, angka, hijaiyah) dan berhitung dengan cara yang menyenangkan, ramah anak, dan mudah dipantau oleh guru maupun orang tua. Aplikasi ini menggabungkan latihan stimulasi motorik halus (menulis langsung di layar sentuh memakai jari atau stylus) dengan umpan balik visual dan audio yang ceria untuk memotivasi anak dalam belajar.</p>
+      <p>A web-based interactive learning application designed for early childhood education (PAUD/TK) to practice writing (letters, numbers, hijaiyah) and counting in a fun, child-friendly environment that is easy for teachers and parents to monitor. The app combines fine motor skills training (drawing on touchscreens using fingers or a stylus) with cheerful visual and audio feedback.</p>
       
       <h4>The Challenge</h4>
-      <p>Anak usia dini (PAUD/TK) butuh media belajar menulis dan berhitung yang interaktif, namun kebanyakan aplikasi belajar yang ada kurang ramah anak dan sulit dipantau progresnya oleh guru/orang tua.</p>
+      <p>Young children need an interactive medium to learn writing and basic arithmetic, but most existing apps are not child-friendly and offer no progress tracking for teachers or parents.</p>
       
       <h4>The Solution</h4>
-      <p>Membangun aplikasi web dengan sistem validasi tulisan tangan berlapis (multi-layer handwriting validation) yang mendeteksi goresan langsung di layar sentuh, dilengkapi umpan balik audio-visual yang ceria untuk memotivasi anak sekaligus memudahkan pemantauan hasil belajar.</p>
+      <p>Building a web application with a multi-layer handwriting validation system that detects strokes on screen, combined with cheerful audio-visual feedback to motivate children while easing progress monitoring for educators and guardians.</p>
     `,
     github: "https://github.com/MSyamil",
     live: "http://sitarop.rf.gd/login"
@@ -56,13 +56,13 @@ const projectsData = [
     tags: ["Streamlit", "Python", "Playwright", "Gemini API", "GPT API", "Vision LLM", "QA Automation"],
     description: `
       <h4>System Architecture & Overview</h4>
-      <p>Aplikasi otomatisasi pengujian web (QA Automation) berbasis kecerdasan buatan. Aplikasi ini menggunakan teknologi Vision LLM (Gemini & GPT) dan Playwright untuk menjalankan skenario pengujian secara mandiri (autonomous), membuat skrip pengujian lewat instruksi bahasa alami, serta mendeteksi dan memperbaiki selector kode yang rusak secara otomatis (Self-Healing).</p>
+      <p>An artificial intelligence-driven QA automation web application. The platform leverages Vision LLMs (Gemini & GPT) and Playwright to execute test scenarios autonomously, generate test scripts using natural language instructions, and automatically heal broken code selectors.</p>
       
       <h4>The Challenge</h4>
-      <p>Pengujian aplikasi web secara manual memakan waktu lama dan rentan human error, terutama saat terjadi perubahan kecil pada struktur halaman (selector) yang membuat skrip pengujian lama gagal berjalan.</p>
+      <p>Manual web application testing is time-consuming and prone to human error, particularly when minor structural UI updates break existing automation scripts.</p>
       
       <h4>The Solution</h4>
-      <p>Mengembangkan agent otomatisasi berbasis Vision LLM (Gemini & GPT) dan Playwright yang mampu menjalankan skenario pengujian dari instruksi bahasa alami, serta mendeteksi dan memperbaiki selector yang rusak secara otomatis (self-healing).</p>
+      <p>Developing an AI agent powered by Vision LLMs (Gemini & GPT) and Playwright capable of running end-to-end tests from natural language prompts, and automatically self-healing broken selectors on the fly.</p>
     `,
     github: "https://github.com/MSyamil",
     live: "https://msyamil-jksi-py-app-aftado.streamlit.app/"

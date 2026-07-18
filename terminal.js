@@ -204,7 +204,6 @@ Available Commands:
   GitHub:    https://github.com/MSyamil
   LinkedIn:  https://www.linkedin.com/in/muhammad-syamil-1ba104423/
   Instagram: https://www.instagram.com/syaforsumbul/
-  Location:  Bogor, Jawa Barat
     `;
     appendOutputLine(contactText.trim().replace(/\n/g, '<br>'));
   }
