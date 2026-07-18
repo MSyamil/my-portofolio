@@ -26,13 +26,13 @@ const projectsData = [
     live: "https://cinematch.free.nf/"
   },
   {
-    title: "SITAROP",
+    title: "Tulis Asik",
     category: "Web Application",
     status: "Active Deployment",
     client: "College Project",
     duration: "1 Month",
     image: "assets/projek2.png",
-    tags: ["Laravel", "Tailwind", "MySQL", "Canvas API", "Handwriting Validation", "Audio Feedback"],
+    tags: ["Laravel", "Tailwind", "MySQL", "Javascript"],
     description: `
       <h4>System Architecture & Overview</h4>
       <p>A web-based interactive learning application designed for early childhood education (PAUD/TK) to practice writing (letters, numbers, hijaiyah) and counting in a fun, child-friendly environment that is easy for teachers and parents to monitor. The app combines fine motor skills training (drawing on touchscreens using fingers or a stylus) with cheerful visual and audio feedback.</p>
@@ -44,7 +44,7 @@ const projectsData = [
       <p>Building a web application with a multi-layer handwriting validation system that detects strokes on screen, combined with cheerful audio-visual feedback to motivate children while easing progress monitoring for educators and guardians.</p>
     `,
     github: "https://github.com/MSyamil",
-    live: "http://sitarop.rf.gd/login"
+    live: "https://tulis-asik.free.nf/"
   },
   {
     title: "Generative AI Black Box Testing",

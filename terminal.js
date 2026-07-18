@@ -184,9 +184,9 @@ Available Commands:
      - Tech: Laravel, Tailwind, MySQL, AHP-SAW
      - Status: Live Production (https://cinematch.free.nf/)
 
-  2. [SITAROP] Interactive Learning & Handwriting Validation for PAUD/TK
-     - Tech: Laravel, Tailwind, MySQL, Canvas API
-     - Status: Live Production (http://sitarop.rf.gd/login)
+  2. [TULIS ASIK] Interactive Learning & Handwriting Validation for PAUD/TK
+     - Tech: Laravel, Tailwind, MySQL, Javascript
+     - Status: Live Production (https://tulis-asik.free.nf/)
 
   3. [GENAI BLACK BOX TESTING] Autonomous QA Agent using Vision LLM & Playwright
      - Tech: Streamlit, Python, Playwright, Gemini & GPT API
@@ -239,7 +239,7 @@ Location: Bogor, ID | Email: Muhammadsyamil2306@gmail.com
 ## FEATURED PROJECTS
 * **Cinematch** (Laravel, Tailwind, MySQL)
   - Aplikasi rekomendasi film menggunakan algoritma AHP-SAW dan mendukung biometric login.
-* **SITAROP** (Laravel, Tailwind, MySQL, Canvas API)
+* **Tulis Asik** (Laravel, Tailwind, MySQL, Javascript)
   - Aplikasi belajar menulis dan berhitung interaktif untuk anak PAUD/TK.
 * **GenAI Black Box Testing** (Streamlit, Python, Playwright, Vision LLMs)
   - Agent otomatisasi pengujian web mandiri berbasis Vision LLM.
