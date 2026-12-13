@@ -182,11 +182,11 @@ Available Commands:
 <span class="term-secondary">Featured Portfolios:</span>
   1. [CINEMATCH] Interactive Movie Recommendation & Biometric Login
      - Tech: Laravel, Tailwind, MySQL, AHP-SAW
-     - Status: Live Production (https://cinematch.free.nf/)
+     - Status: Live Production (https://cinemath-six.vercel.app/)
 
   2. [TULIS ASIK] Interactive Learning & Handwriting Validation for PAUD/TK
      - Tech: Laravel, Tailwind, MySQL, Javascript
-     - Status: Live Production (https://tulis-asik.free.nf/)
+     - Status: Live Production (https://tulis-asik.vercel.app/)
 
   3. [GENAI BLACK BOX TESTING] Autonomous QA Agent using Vision LLM & Playwright
      - Tech: Streamlit, Python, Playwright, Gemini & GPT API

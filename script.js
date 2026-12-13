@@ -23,7 +23,7 @@ const projectsData = [
       <p>Integrating the TMDB API with AHP-SAW algorithms to compute movie match scores based on a balance of critics' ratings and global hype, while implementing biometric login for a highly secure and customized user experience.</p>
     `,
     github: "https://github.com/MSyamil",
-    live: "https://cinematch.free.nf/"
+    live: "https://cinemath-six.vercel.app/"
   },
   {
     title: "Tulis Asik",
@@ -44,7 +44,7 @@ const projectsData = [
       <p>Building a web application with a multi-layer handwriting validation system that detects strokes on screen, combined with cheerful audio-visual feedback to motivate children while easing progress monitoring for educators and guardians.</p>
     `,
     github: "https://github.com/MSyamil",
-    live: "https://tulis-asik.free.nf/"
+    live: "https://tulis-asik.vercel.app/"
   },
   {
     title: "Generative AI Black Box Testing",
